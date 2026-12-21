@@ -2,3 +2,4 @@
 int a=10;
 int b=12;
 Console.WriteLine(a+b);
+Console.WriteLine("Updated main");
